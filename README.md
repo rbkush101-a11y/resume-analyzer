@@ -22,13 +22,6 @@ An intelligent web app that analyzes resumes and compares them with job descript
 - PDFPlumber 📄
 - Basic NLP 🔍
 
----
-
-## 📸 Demo
-
-(Add screenshot here)
-
----
 
 ## ⚙️ Installation
 
